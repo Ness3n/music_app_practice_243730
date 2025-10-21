@@ -8,6 +8,10 @@
     background: yellow;
 }
 
+@media screen and (min-width:800px){
+    
+}
+
 @media (orientation: landscape) and (width >= 800px) and (width <= 1920px){}
 
 @media(orientation: landscape) and (800px <= width <= 1920px) {
@@ -15,6 +19,7 @@
         background: red;
     }
 }
+
 
 @media(orientation: portrait) {
     .music-player{
